@@ -1,0 +1,5 @@
+systemctl enable docker.service
+docker start mariadb
+docker exec -i -t mariadb bash
+mysql -u root -p
+pwd : daily
